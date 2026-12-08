@@ -16,6 +16,7 @@
 
 - **[Midori](https://apps.apple.com/us/app/midori-matcha-ratio/id6751516587)** — Minimalist matcha brewing companion. Solo design & engineering.
 - **[Dougie](https://github.com/nemanjavlahovic/dougie)** — An open-source macOS menu bar app that keeps your Mac awake with a coffee timer. Build from source; a signed download is coming.
+- **[Crate](https://github.com/nemanjavlahovic/crate-for-discogs)** — A Chrome extension that plays any record on Discogs from the page you're browsing. One queue, one player bar, open source.
 
 ## Experiments
 
